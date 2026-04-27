@@ -1,0 +1,190 @@
+* {
+    -fx-font-family: 'Monocraft';
+}
+
+.app-root {
+    -fx-background-color: #1a1a2e;
+    -fx-font-size: 15px;
+}
+
+/* Toolbar & Menu */
+.toolbar {
+    -fx-background-color: #16213e;
+    -fx-padding: 8 12;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 0 0 2 0;
+}
+
+.menu-bar {
+    -fx-background-color: #0f3460;
+    -fx-padding: 4 8;
+}
+
+.menu-bar .menu {
+    -fx-background-color: transparent;
+}
+
+.menu-bar .menu .label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 12px;
+}
+
+.menu-bar .menu:hover,
+.menu-bar .menu:showing {
+    -fx-background-color: #1a1a2e;
+}
+
+.context-menu {
+    -fx-background-color: #16213e;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 2;
+}
+
+.menu-item {
+    -fx-background-color: transparent;
+    -fx-padding: 6 16;
+}
+
+.menu-item .label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.menu-item:hover,
+.menu-item:focused {
+    -fx-background-color: #0f3460;
+}
+
+/* Buttons */
+.btn {
+    -fx-padding: 8 16;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-cursor: hand;
+    -fx-border-width: 2;
+}
+
+.btn-primary {
+    -fx-background-color: #4361ee;
+    -fx-text-fill: white;
+    -fx-border-color: #3a56d4 #2541b2 #2541b2 #3a56d4;
+}
+
+.btn-primary:pressed {
+    -fx-background-color: #3a56d4;
+}
+
+.btn-success {
+    -fx-background-color: #2ecc71;
+    -fx-text-fill: white;
+    -fx-border-color: #27ae60 #1e8449 #1e8449 #27ae60;
+}
+
+.btn-success:pressed {
+    -fx-background-color: #27ae60;
+}
+
+.btn-secondary {
+    -fx-background-color: #6c757d;
+    -fx-text-fill: white;
+    -fx-border-color: #868e96 #495057 #495057 #868e96;
+}
+
+.btn-secondary:pressed {
+    -fx-background-color: #495057;
+}
+
+/* Text Areas */
+.code-area,
+.text-area {
+    -fx-text-fill: #e0e0e0;
+    -fx-background-color: #0d1117;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 2;
+}
+
+.code-area .content,
+.text-area .content {
+    -fx-background-color: #0d1117;
+}
+
+/* Labels */
+.label {
+    -fx-text-fill: #e0e0e0;
+    -fx-font-size: 13px;
+}
+
+/* Progress Bar */
+.progress-bar {
+    -fx-background-color: #1a1a2e;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 2;
+}
+
+.progress-bar .track {
+    -fx-background-color: #16213e;
+}
+
+.progress-bar .bar {
+    -fx-background-color: linear-gradient(to right, #4361ee, #4cc9f0);
+    -fx-background-insets: 0;
+}
+
+/* Scroll */
+.scroll-pane {
+    -fx-background-color: transparent;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: #16213e;
+}
+
+.scroll-bar .track {
+    -fx-background-color: #1a1a2e;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #0f3460;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #4361ee;
+}
+
+/* Focus indicator */
+.text-area:focused {
+    -fx-border-color: #4361ee;
+}
+
+
+/* Alert Dialogs */
+.dialog-pane {
+    -fx-background-color: #1a1a2e;
+    -fx-border-color: #0f3460;
+    -fx-border-width: 2;
+}
+
+.dialog-pane .content.label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.dialog-pane .header-panel {
+    -fx-background-color: #16213e;
+}
+
+.dialog-pane .header-panel .label {
+    -fx-text-fill: #e0e0e0;
+}
+
+.dialog-pane .button-bar .btn {
+    -fx-background-color: #4361ee;
+    -fx-text-fill: white;
+    -fx-border-color: #3a56d4 #2541b2 #2541b2 #3a56d4;
+}
+
+.dialog-pane .button-bar .btn:pressed {
+    -fx-background-color: #3a56d4;
+}
